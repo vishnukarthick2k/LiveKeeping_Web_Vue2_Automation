@@ -1,0 +1,49 @@
+"itemname","HSNCODE","unit"
+ "Resturant","4323","BAG"    774265      
+
+
+
+//div[@class='header-right-content']
+//input[@placeholder='Search Item']  
+"C:\Users\Sidharth Singh\Downloads\Livekeeping-Tally.exe"
+    package Mob_Auto.resttest;
+
+import java.net.URI;
+//import java.net.URL;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.remote.DesiredCapabilities;
+
+import io.appium.java_client.android.AndroidDriver;
+import io.appium.java_client.remote.MobileCapabilityType;
+
+public class MobileAutomation3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub 
+		
+		DesiredCapabilities dc = new DesiredCapabilities();
+		    dc.setCapability(MobileCapabilityType.AUTOMATION_NAME, "Appium");
+            dc.setCapability(MobileCapabilityType.PLATFORM_NAME, "Andriod");
+            dc.setCapability(MobileCapabilityType.PLATFORM_VERSION, 15.0); 
+            dc.setCapability(MobileCapabilityType.DEVICE_NAME, "Andriod Emulator");
+            dc.setCapability(MobileCapabilityType.APP,"C:\\apk\\LKP_WhatsApp_Share_Final.apk" );
+            URI uri =new URI("http://127.0.0.1:4733/");
+            AndroidDriver<WebElement> driver=new AndroidDriver<WebElement>(dc);
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,2 @@
+ Expected: "Plan ends This Month", but got: "No Banner"
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

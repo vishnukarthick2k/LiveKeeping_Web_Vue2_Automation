@@ -1,0 +1,10 @@
+ Error - locator.waitFor: Test ended.
+Call log:
+  - waiting for locator('.NewHeaderDropdownHeadingPortion h6') to be visible
+    - waiting for navigation to finish...
+    - navigated to "https://qa.livekeeping.com/"
+
+Error during logout: Error: locator.click: Test ended.
+Call log:
+  - waiting for locator('//button[@class=\'btn user-profile-btn\']//img[@class=\'img-fluid\']')
+

@@ -1,0 +1,2 @@
+  Expected: [Plan ends in 10 days, Plan ends in 9 days, Plan ends in 8 days, Plan ends in 7 days, Plan ends in 6 days, Plan ends in 5 days, Plan ends in 4 days, Plan ends in 3 days, Plan ends in 2 days, Plan ends in 1 day], but got: "No Banner"
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

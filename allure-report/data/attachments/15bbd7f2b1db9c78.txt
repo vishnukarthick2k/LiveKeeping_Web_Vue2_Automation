@@ -1,0 +1,39 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Successfully navigated to Reports page
+Top Header: Accounting Reports
+Inner Header: Day Book
+Inner Text After Navigation: Day Book
+ Back button clicked.
+Top Header: My Entries
+Inner Header: My Vouchers
+Inner Text After Navigation: My Vouchers
+ Back button clicked.
+Top Header: Financial Reports
+Inner Header: Balance Sheet
+Inner Text After Navigation: Balance Sheet
+ Back button clicked.
+Top Header: Top Reports
+Inner Header: Top Customers
+ Inner Text 'Customers' is visible.
+ Back button clicked.
+Top Header: Sales Overview
+Inner Header: By Month
+ Inner Text 'Month' is visible.
+ Back button clicked.
+Top Header: Stock Reports
+Inner Header: In Stock
+ Inner Text 'In Stock' is visible.
+ Back button clicked.
+Top Header: Receivables
+Inner Header: Due Today
+ Inner Text 'Due Today' is visible.
+ Back button clicked.
+User logged out successfully

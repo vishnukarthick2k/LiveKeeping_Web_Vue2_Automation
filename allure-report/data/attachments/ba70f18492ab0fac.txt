@@ -1,0 +1,4 @@
+Error during logout: Error: locator.click: Test ended.
+Call log:
+  - waiting for locator('//button[@class=\'btn user-profile-btn\']//img[@class=\'img-fluid\']')
+

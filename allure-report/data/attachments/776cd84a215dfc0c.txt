@@ -1,0 +1,11 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+ Configuration label is visible: Configurations
+ User logged out successfully.

@@ -1,0 +1,68 @@
+ User logged in successfully
+NATASHA Distributors Pvt. Ltd.
+🔹 Target Company: 'NATASHA Distributors Pvt. Ltd.'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'NATASHA Distributors Pvt. Ltd.' in the dropdown.
+✔ Selected Company: NATASHA Distributors Pvt. Ltd.
+  'NATASHA Distributors Pvt. Ltd.' selected.
+✔ Selected Company: NATASHA Distributors Pvt. Ltd.
+ Company 'NATASHA Distributors Pvt. Ltd.' selected successfully.
+Found 1 occurrences of QUO_001.
+Records: {
+  BN_ID: 'QUO_001',
+  party_name: 'ICICI BANK A/C',
+  ledger_type: 'SALES ITEM WISE',
+  voucher_no: 'none',
+  date: '24-Jun-27',
+  items: 'COUGH SYRUP DX',
+  qty: '2000',
+  rate: '10',
+  disc: '20',
+  godown: 'Returns Section',
+  description: 'Made in India',
+  amount: 'none',
+  tax_incl: 'yes',
+  narration_notes: 'Good Meds Good Life..',
+  buyers_name: 'CASH',
+  b_country: 'UNITED STATES',
+  b_state: 'CALIFORNIA',
+  reg_type: 'CONSUMER',
+  b_postal_code: '600010',
+  b_gstin_uin: '08AAACH7409R1Z1',
+  place_of_supply: 'MARYLAND',
+  b_address: '10 sea_shore street chennai',
+  cons_name: 'CASH',
+  c_gstin_uin: '33AAACH7409R1Z8',
+  c_country: 'UNITED STATES',
+  c_state: 'DELAWARE',
+  c_postal_code: '600010',
+  c_address: '20 lake_bank street kerala',
+  shipping_date: '20-Jan-24',
+  dispatch_note: 'Dispatch through train',
+  doc_no: 'nat001',
+  bill_no: '$natBiLL001',
+  dispatch_through: 'sPACEX',
+  vechicle_no: 'CA-12-AB-1234',
+  destination: 'MarS',
+  order_date: '10-Dec-25',
+  order_no: 'OrDer#001',
+  mode_of_pay: '$aPPle PAy',
+  other_ref: '#sPACE sHIP01',
+  terms_of_delivery: 'sEnd Within 20 Mins',
+  eway_bill_date: '07-Jan-30',
+  eway_bill_no: '001',
+  use_case: 'creation'
+}
+  Successfully clicked on Reports
+  Successfully clicked on My Quotations
+ICICI BANK A/C is going to selected..
+  Successfully clicked on ICICI BANK A/C
+ICICI BANK A/C has been clicked successfully...
+1 of 1 vouchers
+  Successfully clicked on Party Element
+Here -> ICICI Bank A/c
+Party Input Enabled status: true, Visiblity status: true
+Party Input is successfully clicked.. and filled with data: T E A - P A R T Y
+  Successfully clicked on Create Voucher Button
+ User logged out successfully

@@ -1,0 +1,9 @@
+ Save or success verification failed: locator.waitFor: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator('.configurations_tabing_inner_content div:nth-child(2) .invoice_template_content .success_message').first() to be visible
+
+ Error on label "Pending Amount": Save Failed: locator.waitFor: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator('.configurations_tabing_inner_content div:nth-child(2) .invoice_template_content .success_message').first() to be visible
+
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

@@ -1,0 +1,5 @@
+ TEST FAILED: Error in verifying company dropdown label - expect(received).toBe(expected) // Object.is equality
+
+Expected: "livekeeping testing"
+Received: "automation company"
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

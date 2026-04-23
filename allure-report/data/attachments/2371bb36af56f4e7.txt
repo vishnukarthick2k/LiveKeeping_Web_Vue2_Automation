@@ -1,0 +1,73 @@
+ User logged in successfully
+NATASHA Distributors Pvt. Ltd.
+🔹 Target Company: 'NATASHA Distributors Pvt. Ltd.'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'NATASHA Distributors Pvt. Ltd.' in the dropdown.
+✔ Selected Company: NATASHA Distributors Pvt. Ltd.
+  'NATASHA Distributors Pvt. Ltd.' selected.
+✔ Selected Company: NATASHA Distributors Pvt. Ltd.
+ Company 'NATASHA Distributors Pvt. Ltd.' selected successfully.
+Found 1 occurrences of QUO_002.
+Records: {
+  BN_ID: 'QUO_002',
+  party_name: 'LifeCare Pharma',
+  ledger_type: 'NatashaSales',
+  voucher_no: 'none',
+  date: '24-Jun-27',
+  items: 'COUGH SYRUP DX',
+  qty: '2000',
+  rate: '10',
+  disc: '20',
+  godown: 'Returns Section',
+  description: 'Made in India',
+  amount: 'none',
+  tax_incl: 'yes',
+  narration_notes: 'Good Meds Good Life..',
+  buyers_name: 'CASH',
+  b_country: 'INDIA',
+  b_state: 'KERALA',
+  reg_type: 'CONSUMER',
+  b_postal_code: '600010',
+  b_gstin_uin: '08AAACH7409R1Z1',
+  place_of_supply: 'MAHARASHTRA',
+  b_address: '10 sea_shore street chennai',
+  cons_name: 'CASH',
+  c_gstin_uin: '33AAACH7409R1Z8',
+  c_country: 'INDIA',
+  c_state: 'MAHARASHTRA',
+  c_postal_code: '600010',
+  c_address: '20 lake_bank street kerala',
+  shipping_date: '20-Dec-26',
+  dispatch_note: 'Dispatch through train',
+  doc_no: 'nat001',
+  bill_no: '$natBiLL001',
+  dispatch_through: 'sPACEX',
+  vechicle_no: 'CA-12-AB-1234',
+  destination: 'MarS',
+  order_date: '10-Dec-25',
+  order_no: 'OrDer#001',
+  mode_of_pay: '$aPPle PAy',
+  other_ref: '#sPACE sHIP01',
+  terms_of_delivery: 'sEnd Within 20 Mins',
+  eway_bill_date: '07-Jan-27',
+  eway_bill_no: '002',
+  use_case: 'duplicate'
+}
+ H I V I S H N U duplicate
+NATASHA Distributors Pvt. Ltd.
+🔹 Target Company: 'NATASHA Distributors Pvt. Ltd.'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'NATASHA Distributors Pvt. Ltd.' in the dropdown.
+Create Quotation Menu: Yes
+  Successfully clicked on Create Voucher
+  Successfully clicked on Voucher Type - Quotation
+Header for Quotation: Yes
+  Successfully opened Quotation voucher
+  Successfully clicked on Advanced Settings arrow
+Buyer’s Details
+Consignee Details
+Dispatch Details
+Order Details
+ User logged out successfully

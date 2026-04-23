@@ -1,0 +1,9 @@
+ Error - locator.waitFor: Error: strict mode violation: getByText('NATASHA Distributors Pvt. Ltd.', { exact: true }) resolved to 3 elements:
+    1) <h6>NATASHA Distributors Pvt. Ltd. </h6> aka getByRole('heading', { name: 'NATASHA Distributors Pvt. Ltd.', exact: true })
+    2) <h6>…</h6> aka getByRole('heading', { name: 'NATASHA Distributors Pvt. Ltd.  ' })
+    3) <h6>NATASHA Distributors Pvt. Ltd. ↵                 …</h6> aka locator('#navbarSupportedContent-4').getByText('NATASHA Distributors Pvt. Ltd.')
+
+Call log:
+  - waiting for getByText('NATASHA Distributors Pvt. Ltd.', { exact: true }) to be visible
+
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

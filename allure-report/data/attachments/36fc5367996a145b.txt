@@ -1,0 +1,8 @@
+ User logged in successfully
+✔ Selected Company: Automation Company
+🔹 Currently Selected Company: 'Automation Company'
+ Company 'Automation Company' is displayed on the dropdown label.
+✔ Selected Company: Automation Company
+ Expected 'Livekeeping Testing', but found 'Automation Company'.
+ User logged out successfully
+ User logged out successfully

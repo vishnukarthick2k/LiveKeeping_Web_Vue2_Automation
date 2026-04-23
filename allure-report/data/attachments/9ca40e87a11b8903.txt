@@ -1,0 +1,70 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Successfully navigated to Configuration page
+ Found  label: "Invoice", clicking...
+ Found label: Details 
+Found Text: "Consignee Address"
+Found Checkbox for label "consignee-detail"
+Checkbox "Consignee Address" is already checked.
+Checkbox "Consignee Address" is  unchecked.
+Save button clicked.
+Success message displayed: "Data Saved Successfully!"
+ Found  label: "Voucher Number", clicking...
+Total checkboxes found: 11
+Checkbox 1: Not Checked, Enabled
+Checkbox 1 was unchecked and is now checked.
+Checkbox 2: Not Checked, Enabled
+Checkbox 2 was unchecked and is now checked.
+Checkbox 3: Not Checked, Enabled
+Checkbox 3 was unchecked and is now checked.
+Checkbox 4: Not Checked, Enabled
+Checkbox 4 was unchecked and is now checked.
+Checkbox 5: Not Checked, Enabled
+Checkbox 5 was unchecked and is now checked.
+Checkbox 6: Not Checked, Enabled
+Checkbox 6 was unchecked and is now checked.
+Checkbox 7: Not Checked, Enabled
+Checkbox 7 was unchecked and is now checked.
+Checkbox 8: Not Checked, Enabled
+Checkbox 8 was unchecked and is now checked.
+Checkbox 9: Not Checked, Enabled
+Checkbox 9 was unchecked and is now checked.
+Checkbox 10: Not Checked, Enabled
+Checkbox 10 was unchecked and is now checked.
+Checkbox 11: Not Checked, Enabled
+Checkbox 11 was unchecked and is now checked.
+Total checkboxes updated (newly checked): 11
+Found Text: "Sales"
+Found Checkbox for label "sales"
+Checkbox "Sales" is already checked.
+Checkbox "Sales" is  unchecked.
+Save button clicked.
+Success message displayed: "Data Saved Successfully!"
+ Found  label: "Invoice Template", clicking...
+ Label found: "Default"
+ Clicked label: "Default"
+ Clicked Save button
+ Success message: "Data Saved Successfully!"
+ Found  label: "Invoice Declaration", clicking...
+Found Text: "Customized Declaration"
+Found Checkbox
+Checkbox is already checked.
+Filled text area with: "Testing799 for Demo"
+Save button clicked.
+Success message displayed: "Data Saved Successfully!"
+ Found  label: "Invoice Header", clicking...
+Found Text: "Customized Invoice Header"
+Found Checkbox for label 
+Checkbox  is already checked.
+Text Field Enabled: Sales Header
+Text Field Enabled: true
+Checkbox  is  checked.
+Save button clicked.
+User logged out successfully

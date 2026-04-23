@@ -1,0 +1,32 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Successfully navigated to Configuration page
+ Found  label: "Voucher Number", clicking...
+Total checkboxes found: 11
+Checkbox 1: Checked, Enabled
+Checkbox 2: Checked, Enabled
+Checkbox 3: Checked, Enabled
+Checkbox 4: Checked, Enabled
+Checkbox 5: Not Checked, Enabled
+Checkbox 5 was unchecked and is now checked.
+Checkbox 6: Checked, Enabled
+Checkbox 7: Checked, Enabled
+Checkbox 8: Checked, Enabled
+Checkbox 9: Checked, Enabled
+Checkbox 10: Checked, Enabled
+Checkbox 11: Checked, Enabled
+Total checkboxes updated (newly checked): 1
+Found Text: "Payment"
+Found Checkbox for label "peyment"
+Checkbox "Payment" is already checked.
+Checkbox "Payment" is  unchecked.
+Save button clicked.
+Success message displayed: "Data Saved Successfully!"
+User logged out successfully

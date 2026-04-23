@@ -1,0 +1,12 @@
+ User logged in successfully
+NATASHA Distributors Pvt. Ltd.
+🔹 Target Company: 'NATASHA Distributors Pvt. Ltd.'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'NATASHA Distributors Pvt. Ltd.' in the dropdown.
+✔ Selected Company: NATASHA Distributors Pvt. Ltd.
+  'NATASHA Distributors Pvt. Ltd.' selected.
+✔ Selected Company: NATASHA Distributors Pvt. Ltd.
+ Company 'NATASHA Distributors Pvt. Ltd.' selected successfully.
+.AdvanceSettingsFirstCaptionRechanges i
+ User logged out successfully

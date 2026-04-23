@@ -1,0 +1,196 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Successfully navigated to Reports page
+ Found buttons count: 4
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Current Cleaned Favorites: [ 'Expenses', 'Ledger Report', 'My Vouchers', 'My Quotations' ]
+ Item to Add: Inactive Items
+ Found buttons count: 5
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ 'Inactive Items' successfully added to favorites.
+ Found buttons count: 5
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Current Cleaned Favorites: [
+  'Expenses',
+  'Ledger Report',
+  'My Vouchers',
+  'My Quotations',
+  'Inactive Items'
+]
+ Item to Add: All Due
+ Found buttons count: 6
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ 'All Due' successfully added to favorites.
+ Found buttons count: 6
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Current Cleaned Favorites: [
+  'Expenses',
+  'Ledger Report',
+  'My Vouchers',
+  'My Quotations',
+  'Inactive Items',
+  'All Due'
+]
+ Item to Add: By Month
+ Found buttons count: 7
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ 'By Month' successfully added to favorites.
+ Found buttons count: 7
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ Current Cleaned Favorites: [
+  'Expenses',
+  'Ledger Report',
+  'My Vouchers',
+  'My Quotations',
+  'Inactive Items',
+  'All Due',
+  'By Month'
+]
+ Item to Add: Items Purchased by Value
+ Found buttons count: 8
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ Button 7 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ 'Items Purchased by Value' successfully added to favorites.
+User logged out successfully

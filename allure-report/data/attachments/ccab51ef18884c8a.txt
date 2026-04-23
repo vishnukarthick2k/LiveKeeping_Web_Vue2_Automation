@@ -1,0 +1,179 @@
+ User logged in successfully
+NATASHA Distributors Pvt. Ltd.
+🔹 Target Company: 'NATASHA Distributors Pvt. Ltd.'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'NATASHA Distributors Pvt. Ltd.' in the dropdown.
+✔ Selected Company: NATASHA Distributors Pvt. Ltd.
+  'NATASHA Distributors Pvt. Ltd.' selected.
+✔ Selected Company: NATASHA Distributors Pvt. Ltd.
+ Company 'NATASHA Distributors Pvt. Ltd.' selected successfully.
+Found 1 occurrences of QUO_001.
+Records: {
+  BN_ID: 'QUO_001',
+  party_name: 'ICICI BANK A/C',
+  ledger_type: 'SALES ITEM WISE',
+  voucher_no: 'none',
+  date: '24-Jun-27',
+  items: 'COUGH SYRUP DX',
+  qty: '2000',
+  rate: '10',
+  disc: '20',
+  godown: 'Returns Section',
+  description: 'Made in India',
+  amount: 'none',
+  tax_incl: 'yes',
+  narration_notes: 'Good Meds Good Life..',
+  buyers_name: 'CASH',
+  b_country: 'UNITED STATES',
+  b_state: 'CALIFORNIA',
+  reg_type: 'CONSUMER',
+  b_postal_code: '600010',
+  b_gstin_uin: '08AAACH7409R1Z1',
+  place_of_supply: 'MARYLAND',
+  b_address: '10 sea_shore street chennai',
+  cons_name: 'CASH',
+  c_gstin_uin: '33AAACH7409R1Z8',
+  c_country: 'UNITED STATES',
+  c_state: 'DELAWARE',
+  c_postal_code: '600010',
+  c_address: '20 lake_bank street kerala',
+  shipping_date: '20-Jan-24',
+  dispatch_note: 'Dispatch through train',
+  doc_no: 'nat001',
+  bill_no: '$natBiLL001',
+  dispatch_through: 'sPACEX',
+  vechicle_no: 'CA-12-AB-1234',
+  destination: 'MarS',
+  order_date: '10-Dec-25',
+  order_no: 'OrDer#001',
+  mode_of_pay: '$aPPle PAy',
+  other_ref: '#sPACE sHIP01',
+  terms_of_delivery: 'sEnd Within 20 Mins',
+  eway_bill_date: '07-Jan-30',
+  eway_bill_no: '001',
+  use_case: 'creation'
+}
+Create Quotation Menu: Yes
+  Successfully clicked on Create Voucher
+  Successfully clicked on Voucher Type - Quotation
+Header for Quotation: Yes
+  Successfully opened Quotation voucher
+Select Party Enable: true, Visible: true
+Clicked placeholder: Select Party
+  Successfully clicked on ICICI Bank A/c
+Select Ledger Enable: true, Visible: true
+Clicked placeholder: Select Ledger
+  Successfully clicked on Sales Item Wise
+Search Item Enable: true, Visible: true
+Clicked placeholder: Search Item
+  Successfully clicked on Cough Syrup DX
+Qty Enabled status: true, Visiblity status: true
+Qty is successfully clicked.. and filled with data: 2000
+Rate Enabled status: true, Visiblity status: true
+Rate is successfully clicked.. and filled with data: 10
+Disc % Enabled status: true, Visiblity status: true
+Disc % is successfully clicked.. and filled with data: 20
+Selected Option: Returns Section clicked successfully... Enable: true, Visible: true
+Description Enabled status: true, Visiblity status: true
+Description is successfully clicked.. and filled with data: Made in India
+  Successfully clicked on Date
+Target_Date: 24,jun,27
+Current Calender_Date: jul,2025
+CheckBox: Tax Incl. Enabled status: true, Visiblity status: true checkBox not checked..
+CheckBox: Tax Incl. checked successfully..
+Rate Enabled status: true, Visiblity status: true
+Rate is successfully clicked.. and filled with data: 10
+  Successfully clicked on Narration arrow
+Narration Enabled status: true, Visiblity status: true
+Narration is successfully clicked.. and filled with data: Good Meds Good Life..
+  Successfully clicked on Advanced Settings arrow
+buyersdetails
+Buyer’s Details clicked successfully...
+Buyer's Name Enable: true, Visible: true
+Clicked placeholder: Buyer's Name
+  Successfully clicked on Cash
+Buyer's Country Enable: true, Visible: true
+Clicked placeholder: Buyer's Country
+  Successfully clicked on United States
+Buyer's State Enable: true, Visible: true
+Clicked placeholder: Buyer's State
+  Successfully clicked on California
+Registration Type Enable: true, Visible: true
+Clicked placeholder: Registration Type
+  Successfully clicked on Consumer
+Place of Supply Enable: true, Visible: true
+Clicked placeholder: Place of Supply
+  Successfully clicked on Maryland
+Postal Code Enabled status: true, Visiblity status: true
+Postal Code is successfully clicked.. and filled with data: 600010
+GSTIN/UIN Enabled status: true, Visiblity status: true
+GSTIN/UIN is successfully clicked.. and filled with data: 08AAACH7409R1Z1
+Address Enabled status: true, Visiblity status: true
+Address is successfully clicked.. and filled with data: 10 sea_shore street chennai
+consigneedetails
+Consignee Details clicked successfully...
+Consignee Name Enable: true, Visible: true
+Clicked placeholder: Consignee Name
+  Successfully clicked on Cash
+Consignee Country Enable: true, Visible: true
+Clicked placeholder: Consignee Country
+  Successfully clicked on United States
+Consignee State Enable: true, Visible: true
+Clicked placeholder: Consignee State
+  Successfully clicked on Delaware
+GSTIN/UIN Enabled status: true, Visiblity status: true
+GSTIN/UIN is successfully clicked.. and filled with data: 33AAACH7409R1Z8
+Postal Code Enabled status: true, Visiblity status: true
+Postal Code is successfully clicked.. and filled with data: 600010
+Address Enabled status: true, Visiblity status: true
+Address is successfully clicked.. and filled with data: 20 lake_bank street kerala
+dispatchdetails
+Dispatch Details clicked successfully...
+  Successfully clicked on Shipping Date
+Target_Date: 20,jan,24
+Current Calender_Date: jul,2025
+Dispatch Note Enabled status: true, Visiblity status: true
+Dispatch Note is successfully clicked.. and filled with data: Dispatch through train
+Document No. Enabled status: true, Visiblity status: true
+Document No. is successfully clicked.. and filled with data: nat001
+Bill Number Enabled status: true, Visiblity status: true
+Bill Number is successfully clicked.. and filled with data: $natBiLL001
+Dispatch Through Enabled status: true, Visiblity status: true
+Dispatch Through is successfully clicked.. and filled with data: sPACEX
+Vehicle Number Enabled status: true, Visiblity status: true
+Vehicle Number is successfully clicked.. and filled with data: CA-12-AB-1234
+Destination Enabled status: true, Visiblity status: true
+Destination is successfully clicked.. and filled with data: MarS
+orderdetails
+Order Details clicked successfully...
+  Successfully clicked on Order Date
+Target_Date: 10,dec,25
+Current Calender_Date: jul,2025
+Order Number Enabled status: true, Visiblity status: true
+Order Number is successfully clicked.. and filled with data: OrDer#001
+Mode of Payment Enabled status: true, Visiblity status: true
+Mode of Payment is successfully clicked.. and filled with data: $aPPle PAy
+Other Reference Enabled status: true, Visiblity status: true
+Other Reference is successfully clicked.. and filled with data: #sPACE sHIP01
+Terms of Delivery Enabled status: true, Visiblity status: true
+Terms of Delivery is successfully clicked.. and filled with data: sEnd Within 20 Mins
+undefined: Yes
+  Successfully clicked on + Add Taxes
+Amount-TAX Enabled status: true, Visiblity status: true
+Amount-TAX is successfully clicked.. and filled with data: 500
+Amount-TAX Enabled status: true, Visiblity status: true
+Amount-TAX is successfully clicked.. and filled with data: 500
+Taxes Enable: true, Visible: true
+Clicked placeholder: Taxes
+  Successfully clicked on SGST @ 6%
+SGST @ 6% is found in the dropdown..
+Taxes Enable: true, Visible: true
+Clicked placeholder: Taxes
+  Successfully clicked on SGST @ 6%
+SGST @ 6% is found in the dropdown..
+  Successfully clicked on Create Voucher Button
+Warning_Message_Popup: Yes
+Warning Message visible: true
+NAME OF THE WARN MESSAGE: Quotation already created for this Voucher Number.
+ User logged out successfully

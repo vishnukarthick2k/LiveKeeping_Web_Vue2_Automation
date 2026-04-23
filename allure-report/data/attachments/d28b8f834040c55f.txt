@@ -1,0 +1,2 @@
+Upgrade Button Test Failed:  Upgrade Button is NOT visible as expected.
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

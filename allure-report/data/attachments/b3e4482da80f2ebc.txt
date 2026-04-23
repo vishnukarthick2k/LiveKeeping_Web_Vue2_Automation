@@ -1,0 +1,13 @@
+ User logged in successfully
+✅ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+ Banner is not found
+Banner is NOT visible as expected.
+User logged out successfully

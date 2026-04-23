@@ -1,0 +1,2 @@
+Banner Visibility Test Failed: Banner is not Visible
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

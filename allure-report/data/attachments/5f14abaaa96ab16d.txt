@@ -1,0 +1,31 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Successfully navigated to Configuration page
+ Found  label: "Outstanding", clicking...
+ Found label: Details 
+ Found Text: "Bank Details"
+ Found Checkbox with id "Bank-Detail"
+ Checkbox "Bank Details" is already checked.
+ Dropdown options:
+0: 
+                                    Please Select Bank
+                                  
+1: 
+                                    Bank1
+                                  
+2: 
+                                    Bankk
+                                  
+ Selected option [1]: 
+                                    Bank1
+                                  
+ Save button clicked.
+ Success message: "Data Saved Successfully!"
+User logged out successfully

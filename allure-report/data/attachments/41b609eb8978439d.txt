@@ -1,0 +1,11 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+TallyBackupText: 01 Apr 2025 03:25:51 manual-01042025-15255064220.zip 01 Apr 2025 04:42:28 manual-01042025-15255064220.zip 01 Apr 2025 06:44:02 manual-01042025-18440098452.zip
+ User logged out successfully

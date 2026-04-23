@@ -1,0 +1,2 @@
+Configuration Crown Visibility Test Failed:  Crown is visible on Configuration when it should not be.
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

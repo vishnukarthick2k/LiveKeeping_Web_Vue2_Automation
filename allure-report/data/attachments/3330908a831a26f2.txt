@@ -1,0 +1,2 @@
+Tally Backup Crown Visibility Test Failed:  Crown is visible on Tally Backup when it should not be.
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

@@ -1,0 +1,15 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Create Sales Menu: Yes
+  Successfully clicked on Create Voucher
+  Successfully clicked on Voucher Type - Sales
+Header for Sales: Yes
+  Successfully opened Sales voucher
+ User logged out successfully

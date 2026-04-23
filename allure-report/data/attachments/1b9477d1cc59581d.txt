@@ -1,0 +1,291 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Successfully navigated to Reports page
+ Found buttons count: 5
+ Button 0 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 1 text: 
+                        Accounting Reports - Inactive Customers
+                      
+ Button 2 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 3 text: 
+                        Receivables - All Due
+                      
+ Button 4 text: 
+                        Sales Overview - By Month
+                      
+ Current favorites count: 5
+ Trying to select favorites until hitting limit (10)...
+ Found buttons count: 6
+ Button 0 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 1 text: 
+                        Accounting Reports - Inactive Customers
+                      
+ Button 2 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 3 text: 
+                        Receivables - All Due
+                      
+ Button 4 text: 
+                        Sales Overview - By Month
+                      
+ Button 5 text: 
+                        Accounting Reports - Day Book
+                      
+ Selected one. Total favorites: 6
+ Found buttons count: 7
+ Button 0 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 1 text: 
+                        Accounting Reports - Inactive Customers
+                      
+ Button 2 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 3 text: 
+                        Receivables - All Due
+                      
+ Button 4 text: 
+                        Sales Overview - By Month
+                      
+ Button 5 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 6 text: 
+                        Accounting Reports - Expenses
+                      
+ Selected one. Total favorites: 7
+ Found buttons count: 8
+ Button 0 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 1 text: 
+                        Accounting Reports - Inactive Customers
+                      
+ Button 2 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 3 text: 
+                        Receivables - All Due
+                      
+ Button 4 text: 
+                        Sales Overview - By Month
+                      
+ Button 5 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 6 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 7 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Selected one. Total favorites: 8
+ Found buttons count: 9
+ Button 0 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 1 text: 
+                        Accounting Reports - Inactive Customers
+                      
+ Button 2 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 3 text: 
+                        Receivables - All Due
+                      
+ Button 4 text: 
+                        Sales Overview - By Month
+                      
+ Button 5 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 6 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 7 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 8 text: 
+                        My Entries - My Vouchers
+                      
+ Selected one. Total favorites: 9
+ Found buttons count: 10
+ Button 0 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 1 text: 
+                        Accounting Reports - Inactive Customers
+                      
+ Button 2 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 3 text: 
+                        Receivables - All Due
+                      
+ Button 4 text: 
+                        Sales Overview - By Month
+                      
+ Button 5 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 6 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 7 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 8 text: 
+                        My Entries - My Vouchers
+                      
+ Button 9 text: 
+                        My Entries - My Quotations
+                      
+ Selected one. Total favorites: 10
+ Max Popup Message: You can add a maximum of 10 Favourite Items
+ More than 4 favorites — unfavoriting one-by-one until 4 remain...
+ Found buttons count: 9
+ Button 0 text: 
+                        Accounting Reports - Inactive Customers
+                      
+ Button 1 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 2 text: 
+                        Receivables - All Due
+                      
+ Button 3 text: 
+                        Sales Overview - By Month
+                      
+ Button 4 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 5 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 6 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 7 text: 
+                        My Entries - My Vouchers
+                      
+ Button 8 text: 
+                        My Entries - My Quotations
+                      
+ Deselected one. Remaining favorites: 9
+ Found buttons count: 8
+ Button 0 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 1 text: 
+                        Receivables - All Due
+                      
+ Button 2 text: 
+                        Sales Overview - By Month
+                      
+ Button 3 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 4 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 5 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 6 text: 
+                        My Entries - My Vouchers
+                      
+ Button 7 text: 
+                        My Entries - My Quotations
+                      
+ Deselected one. Remaining favorites: 8
+ Found buttons count: 7
+ Button 0 text: 
+                        Receivables - All Due
+                      
+ Button 1 text: 
+                        Sales Overview - By Month
+                      
+ Button 2 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 3 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 4 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 5 text: 
+                        My Entries - My Vouchers
+                      
+ Button 6 text: 
+                        My Entries - My Quotations
+                      
+ Deselected one. Remaining favorites: 7
+ Found buttons count: 6
+ Button 0 text: 
+                        Sales Overview - By Month
+                      
+ Button 1 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 2 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 3 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 4 text: 
+                        My Entries - My Vouchers
+                      
+ Button 5 text: 
+                        My Entries - My Quotations
+                      
+ Deselected one. Remaining favorites: 6
+ Found buttons count: 5
+ Button 0 text: 
+                        Accounting Reports - Day Book
+                      
+ Button 1 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 2 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 3 text: 
+                        My Entries - My Vouchers
+                      
+ Button 4 text: 
+                        My Entries - My Quotations
+                      
+ Deselected one. Remaining favorites: 5
+ Found buttons count: 4
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Deselected one. Remaining favorites: 4
+ Popup Message: You must have 4 Favourite Items
+User logged out successfully

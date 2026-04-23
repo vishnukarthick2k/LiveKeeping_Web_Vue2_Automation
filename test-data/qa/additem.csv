@@ -1,0 +1,20 @@
+TestId,login,otp1,otp2,otp3,otp4,ledgername,address,updatepartyname,itemname,Hsncodevalue,HsnUnit,itemname2,duplicateitem,updateitemvalue,ledgername2,itemname3,itemname4,ledgername3,ledgername4,targetCompany
+TC_01,9345045123,1,2,3,4,Bot1,Noidasector541,girish1,ItemTesting1,22421,pcs,TestingItems2,Item11,UpdateTestingItem,Updatrty2,ITEM2,itemselect,Ledger12,ledger123,LiveTech Pvt Ltd(Tanisha Test )
+TC_02,9999999999,1,2,3,4,TestingShiva,Noidasector542,LedgerUpDate223,ItemMouse,22422,Pcs,EasyWash,HandWash,UpdateTestingItem,HelloLedger,Detergent,Facewash,Partyjuicer,Notvalidparty,Livekeeping Testing
+TC_03,9345045123,1,2,3,4,Bot3,Noidasector543,girish3,3Botttleitem333,22423,pcs,Umbrtella3,Item13,itemfortTest3,UpdateParty2,ITEM2,itemselect,Ledger12,ledger123,Livekeeping Testing
+TC_04,9345045123,1,2,3,4,Bot334443,Noidasector5434,girish34,Kitchen,227736,pcs,ItemTest2,ITEMS11,itemfortTest4,UpdateParty2,ITEM2,itemselect,Ledger12,ledger123,Livekeeping Testing
+TC_05,9345045123,1,2,3,4,Bot5,Noidasector545,girish5,5Botttleitem335,22425,pcs,Umbrtella5,Item15,itemfortTest5,UpdateParty2,ITEM2,itemselect,Ledger12,ledger123,Livekeeping Testing
+TC_06,9345045123,1,2,3,4,Bot6,Noidasector546,girish6,6Botttleitem336,22426,pcs,Umbrtella6,Item16,itemfortTest6,UpdateParty2,ITEM2,itemselect,Ledger12,ledger123,Livekeeping Testing
+TC_07,9345045123,1,2,3,4,Bot7,Noidasector547,girish9,7Botttleitem337,22427,pcs,Umbrtella7,Item17,itemfortTest7,UpdateParty2,ITEM2,itemselect,Ledger12,ledger123,Livekeeping Testing
+TC_08,9345045123,1,2,3,4,Bot8,Noidasector548,girish7,8Botttleitem338,22428,pcs,Umbrtella8,Item18,itemfortTest8,UpdateParty2,ITEM2,itemselect,Ledger12,ledger123,Livekeeping Testing
+TC_09,9521707356,1,2,3,4,Bot9,Noidasector549,girish8,9Botttleitem339,22429,pcs,Umbrtella9,Item19,itemfortTest9,UpdateParty2,ITEM2,itemselect,Ledger12,ledger123,Livekeeping Testing
+TC_10,9999999999,1,2,3,4,TestingShiva,Noidasector542,LedgerUpDate223,ItemMouse,22422,Pcs,EasyWash,HandWash,UpdateTestingItem,HelloLedger,Detergent,Facewash,Partyjuicer,Notvalidparty,NATASHA Distributors Pvt. Ltd.
+TC_11,9999999999,1,2,3,4,TestingShiva,Noidasector542,LedgerUpDate223,ItemMouse,22422,Pcs,EasyWash,HandWash,UpdateTestingItem,HelloLedger,Detergent,Facewash,Partyjuicer,Notvalidparty,Gk Exports(Gavaskar chetti)
+
+
+  
+ 
+
+
+
+

@@ -1,0 +1,18 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Available Companies: Automation Company, Livekeeping Testing, Nigam Pvt Ltd
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Successfully navigated to Configuration page
+ Found  label: "Invoice Header", clicking...
+Found Text: "Customized Invoice Header"
+Found Checkbox for label 
+Checkbox  is already checked.
+Total placeholders found: 12
+ Total disabled placeholders: 0
+Save button is  visible & Enabled
+User logged out successfully

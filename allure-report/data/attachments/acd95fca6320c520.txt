@@ -1,0 +1,5 @@
+Failed at step with label: locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator('.invoice_template_content .success_message:visible').first() to be visible
+
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

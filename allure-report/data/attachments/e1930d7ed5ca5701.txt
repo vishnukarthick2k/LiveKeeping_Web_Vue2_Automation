@@ -1,0 +1,2 @@
+Tally Theme Button Visibility Test Failed: Tally Theme Button is unexpectedly visible!
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

@@ -1,0 +1,4 @@
+Tally Backup Test Failed: expect(received).toBeFalsy()
+
+Received: true
+Error during logout: Error: page.waitForSelector: selector: expected string, got object

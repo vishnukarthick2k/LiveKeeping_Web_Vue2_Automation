@@ -1,0 +1,203 @@
+ User logged in successfully
+🔹 Target Company: 'Livekeeping Testing'
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Available Companies: Gk Exports(Gavaskar k), Livekeeping Testing, LiveTech Pvt Ltd(Gavaskar k), NATASHA Distributors Pvt. Ltd., Prerna-R-Enterprises(Gavaskar k), Technolite
+ Found 'Livekeeping Testing' in the dropdown.
+✔ Selected Company: Livekeeping Testing
+  'Livekeeping Testing' selected.
+✔ Selected Company: Livekeeping Testing
+ Company 'Livekeeping Testing' selected successfully.
+Successfully navigated to Reports page
+ Found buttons count: 8
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ Button 7 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Initial favorites count: 8
+ Found buttons count: 8
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ Button 7 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Current Cleaned Favorites: [
+  'Expenses',
+  'Ledger Report',
+  'My Vouchers',
+  'My Quotations',
+  'Inactive Items',
+  'All Due',
+  'By Month',
+  'Items Purchased by Value'
+]
+ Item to Add: Day Book
+ Found buttons count: 8
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ Button 7 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Found buttons count: 9
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ Button 7 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 8 text: 
+                        Accounting Reports - Day Book
+                      
+ Star icon src for 'Day Book': /img/filled star.21bbb9b4.svg
+ Star icon for 'Day Book' is correctly filled.
+ Found buttons count: 9
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ Button 7 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 8 text: 
+                        Accounting Reports - Day Book
+                      
+ Found buttons count: 9
+ Button 0 text: 
+                        Accounting Reports - Expenses
+                      
+ Button 1 text: 
+                        Accounting Reports - Ledger Report
+                      
+ Button 2 text: 
+                        My Entries - My Vouchers
+                      
+ Button 3 text: 
+                        My Entries - My Quotations
+                      
+ Button 4 text: 
+                        Accounting Reports - Inactive Items
+                      
+ Button 5 text: 
+                        Receivables - All Due
+                      
+ Button 6 text: 
+                        Sales Overview - By Month
+                      
+ Button 7 text: 
+                        Top Reports - Items Purchased by Value
+                      
+ Button 8 text: 
+                        Accounting Reports - Day Book
+                      
+ Current Cleaned Favorites: [
+  'Expenses',
+  'Ledger Report',
+  'My Vouchers',
+  'My Quotations',
+  'Inactive Items',
+  'All Due',
+  'By Month',
+  'Items Purchased by Value',
+  'Day Book'
+]
+ Item to Add: Expenses
+ 'Expenses' is already present in the favorites list. Skipping...
+
+ Starting cleanup (deselection)...
+🔄 After deselection, star icon src for 'Day Book': /img/unfilled star.6c50fb29.svg
+ 'Day Book' successfully removed from favorites (unfilled star).
+🔄 After deselection, star icon src for 'Expenses': /img/unfilled star.6c50fb29.svg
+ 'Expenses' successfully removed from favorites (unfilled star).
+User logged out successfully
